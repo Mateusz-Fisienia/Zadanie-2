@@ -19,7 +19,9 @@ class Trip:
     def add_destination(self, dest):
         self.destinations.append(dest)
 
-# Użycie
+
+
+
 trip = Trip("Wakacje 2026")
 turkey = Destination("Turcja")
 turkey.add_activity("Zamek w Alanyi", "17:00")
